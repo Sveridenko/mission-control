@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v6
       # Задача семинара: добавьте два шага проверки перед сборкой страницы.
       - name: Run unit tests
-        run: make tests
+        run: make test
       - name: Validate mission data
         run: make check-data
       - name: Build Mission Control page
